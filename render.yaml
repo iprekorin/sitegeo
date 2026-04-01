@@ -1,0 +1,8 @@
+services:
+  - type: static
+    name: weather-app
+    buildDir: dist
+    staticPublish: index.html
+    routes:
+      - source: /(.*)
+        destination: index.html
